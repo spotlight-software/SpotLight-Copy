@@ -1,7 +1,7 @@
 # SpotLight Copy
 **Free file copy program for Windows, by SpotLight Software**
 
-> ⚠️ **Beta version (v0.5.0)** – the main features are in place, but there may still be bugs, and features may still change. Your feedback helps a lot!
+> ⚠️ **Beta version (v0.7.0)** – the main features are in place, but there may still be bugs, and features may still change. Your feedback helps a lot!
 
 ![SpotLight Copy](SpotLight-Copy.png)
 
@@ -9,10 +9,20 @@ SpotLight Copy copies and moves your files through a queue. It can take over nor
 
 ---
 
+## What's new in v0.7.0
+- **Everything stays exactly as the original** – copies keep all original dates (created, modified, accessed), attributes and extra file data, for files and folders
+- **Details tab** – see every single file of a task while it is copied, and what happened to each file afterwards
+- **Fix** – a skipped task now shows the status Stopped, not Done
+
+See the [release notes](../../releases/latest) for details.
+
+---
+
 ## Features
 
 ### Safe copying
-- **Your originals are never changed** – they are only read, never written
+- **Your originals are never changed** – they are only read, never written (not even the "last accessed" date)
+- **Copies stay exactly the same** – all original dates (created, modified, accessed) and attributes are kept, for files and folders, including extra file data such as the "downloaded from the internet" mark
 - **Copy to a temporary file first** – the copy gets its real name only when it is complete
 - **Check after copying** – the copy is compared with the original (can be switched off)
 - **Cut (move)** – the original is deleted only after the copy has been checked, even when the check after copying is switched off
@@ -21,7 +31,8 @@ SpotLight Copy copies and moves your files through a queue. It can take over nor
 ### Queue
 - **Copy queue** – copy jobs run one after another instead of all at once
 - **Small files are copied right away**, without waiting in the queue (limit in Settings)
-- **Two lists** – active tasks at the top, finished tasks at the bottom (finished tasks are cleared automatically); drag the line between them to resize
+- **Two lists** – active tasks at the top; at the bottom the tabs **Finished** and **Details** (finished tasks are cleared automatically); drag the line between them to resize
+- **Details tab** – click a task at the top to see its files while they are copied; double-click a finished task to see what happened to each file (copied and checked, moved, skipped, overwritten, renamed, error …). Sort by clicking a column; right-click a file for Open folder and Copy path
 - **Drag tasks up and down** to change the order
 - **Priority queue** – right-click a task: Start next, To the top, To the bottom, Hold / Release, Remove from queue
 - **Pause and start this one** – pauses the current task, starts the chosen one, and then continues the paused task
